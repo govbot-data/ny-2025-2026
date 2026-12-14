@@ -67,6 +67,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:58Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO CRIME VICTIMS, CRIME AND CORRECTION",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T22:32:25Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 158A",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T22:32:25Z"
+      }
     }
   ],
   "sponsorships": [
@@ -326,11 +351,6 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "A 1283",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "S 321",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"
@@ -356,10 +376,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S158A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S158A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "CPL \u00a7 440.45",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/CPL/"
+    },
     {
       "publication": "New York Laws",
       "citation": "CPL \u00a7 440.45",
@@ -391,7 +430,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:58Z",
+    "logs_latest_update": "2026-12-14T22:32:25Z",
     "text_extraction_latest_update": "2026-12-12T23:44:00.421196Z",
     "text_extraction_from_logs_update": "2026-07-21T18:58:58Z"
   }

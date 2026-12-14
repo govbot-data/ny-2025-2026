@@ -1,0 +1,264 @@
+Title: 
+Official Title: 
+Source: versions - S158A
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+158--A
+2025-2026 Regular Sessions
+IN SENATE
+(Prefiled)
+January 8, 2025
+___________
+Introduced by Sens. SALAZAR, BAILEY, BASKIN, BOTTCHER, BRISPORT, BROUK,
+CLEARE, COMRIE, COONEY, FERNANDEZ, GONZALEZ, GOUNARDES, HARCKHAM,
+HINCHEY, JACKSON, KAVANAGH, KRUEGER, LIU, MAY, MAYER, MYRIE, PARKER,
+PERSAUD, RAMOS, RIVERA, SANDERS, SEPULVEDA, SERRANO, STAVISKY, WEBB --
+read twice and ordered printed, and when printed to be committed to
+the Committee on Codes -- recommitted to the Committee on Codes in
+accordance with Senate Rule 6, sec. 8 -- reported favorably from said
+committee and committed to the Committee on Crime Victims, Crime and
+Correction -- committee discharged, bill amended, ordered reprinted as
+amended and recommitted to said committee
+AN ACT to amend the criminal procedure law, in relation to authorizing
+certain persons confined in institutions operated by the department of
+corrections and community supervision to apply for a sentence
+reduction
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. The criminal procedure law is amended by adding a new
+2 section 440.45 to read as follows:
+3 § 440.45 Application for sentence reduction.
+4 1. (a) Notwithstanding any other provision of law, including any mini-
+5 mum sentence requirement, any person confined in an institution operated
+6 by the department of corrections and community supervision who has
+7 served ten years of their sentence, or one-half of the minimum term of
+8 an indeterminate sentence where the minimum term equals or exceeds ten
+9 years, or one-half of a determinate sentence where the sentence equals
+10 or exceeds ten years, whichever is less, may apply for a reduction of
+11 their sentence pursuant to the provisions of this statute. For the
+12 purposes of this subdivision, the term "sentence" shall include any
+13 aggregate sentence where consecutive sentences are imposed.
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD00043-02-6
+
+S. 158--A 2
+1 (b) Notwithstanding paragraph (a) of this subdivision, an otherwise
+2 ineligible person shall be deemed eligible to apply for a reduction in
+3 sentence upon consent of the prosecutor in the underlying criminal
+4 action in which the sentence was imposed.
+5 (c) Notwithstanding paragraph (a) of this subdivision, the prosecutor
+6 in the underlying criminal action in which a sentence was imposed may
+7 initiate an application for resentencing on behalf of the incarcerated
+8 individual and upon such application an attorney shall be assigned to
+9 represent the incarcerated individual in proceedings pursuant to this
+10 section.
+11 (d) No waiver of the right to make an application for a sentence
+12 reduction under this section shall be permitted or honored by the
+13 sentencing court. Any such waiver shall be deemed void and unenforcea-
+14 ble.
+15 (e) No less than thirty days before the date on which the person
+16 becomes eligible pursuant to paragraph (a) of this subdivision to apply
+17 for a sentence reduction, the department of corrections and community
+18 supervision shall provide written notice of this section and its
+19 provisions to:
+20 (i) the defendant;
+21 (ii) the attorney of record;
+22 (iii) the administrator of the county panel established for purposes
+23 of the administration of article eighteen-B of the county law and all
+24 institutional offices that provide criminal defense services within the
+25 county in which the sentence was imposed;
+26 (iv) Prisoners' Legal Services of New York;
+27 (v) the sentencing court; and
+28 (vi) the prosecutor in the underlying criminal action in which the
+29 sentence was imposed.
+30 (f) A person who is eligible for a sentence reduction pursuant to this
+31 subdivision may request that the court assign such person an attorney
+32 for the preparation of and proceedings on the application for resentenc-
+33 ing pursuant to this section. The attorney shall be assigned in accord-
+34 ance with the provisions of subdivision one of section seven hundred
+35 seventeen and subdivision four of section seven hundred twenty-two of
+36 the county law and the related provisions of article eighteen-A of such
+37 law for the application and any proceedings under this section, includ-
+38 ing any appeal and successive application. The court shall notify the
+39 applicant about the appointment of counsel.
+40 2. (a) An application for a sentence reduction under this section
+41 shall be filed in the county in which the sentence was imposed to reduce
+42 the sentence of the applicant pursuant to this section and may include
+43 affidavits, letters, declarations, records from the department of
+44 corrections and community supervision, video submissions, or any other
+45 written or electronic material.
+46 (b) Upon the court's receipt of an application for a sentence
+47 reduction, the court shall promptly notify the appropriate prosecutor
+48 and provide such prosecutor with a copy of the application.
+49 (c) An application filed pursuant to this section shall be randomly
+50 assigned by the administrative judge designated by the office of court
+51 administration with jurisdiction over the county where the application
+52 is filed to any superior court judge with criminal jurisdiction other
+53 than the judge who first sentenced the applicant unless the judge who
+54 first sentenced the applicant is the only judge in that county.
+55 (d) An application filed under this section may be amended or supple-
+56 mented as necessary.
+
+S. 158--A 3
+1 (e) After the filing of an application to reduce a sentence under this
+2 section, the court may direct the parties to expand the record by
+3 submitting additional written materials relating to the application.
+4 (f) (i) The court shall, upon request of the applicant or the prose-
+5 cuting office, conduct a hearing on the application, at which the appli-
+6 cant and counsel for the applicant shall be given the opportunity to be
+7 heard. Such hearing shall be recorded or transcribed. The applicant has
+8 the right to be present at any such hearing unless the applicant waives
+9 the right to be present in writing.
+10 (ii) In a hearing pursuant to subparagraph (i) of this paragraph, the
+11 court shall allow parties to present any evidence pertinent to the issue
+12 of a sentence reduction and the factors outlined in paragraph (b) of
+13 subdivision four of this section. Such evidence may include documents,
+14 live testimony, tangible objects, or any other class of evidence or
+15 information pertinent to sentencing. At such hearing, the applicant
+16 shall have the right to make a statement personally, on their own
+17 behalf, in the same manner as provided in subdivision one of section
+18 380.50 of this part.
+19 3. (a) Notwithstanding any other provision of law, a court shall
+20 reduce a term of imprisonment imposed upon a defendant if:
+21 (i) the applicant is eligible pursuant to subdivision one of this
+22 section; and
+23 (ii) the court finds, after considering the factors set forth in
+24 subdivision four of this section, that the interests of justice warrant
+25 a sentence modification.
+26 (b) (i) Notwithstanding any other provision of law, when reducing an
+27 applicant's sentence under this section, the court may issue a sentence
+28 less than the minimum term of a determinate sentence, and less than the
+29 minimum and maximum terms of an indeterminate sentence otherwise
+30 required by article seventy of the penal law. Otherwise, the applicable
+31 provisions in article seventy of the penal law in effect at the time of
+32 the sentence reduction shall apply.
+33 (ii) Notwithstanding any other provision of law, when reducing an
+34 applicant's sentence under this section, the court may issue a sentence
+35 to be served concurrently to any other sentence of imprisonment, being
+36 served by the applicant.
+37 (iii) Notwithstanding any other provision of law, when reducing an
+38 applicant's sentence under this section, the court may sentence the
+39 applicant to a less than minimum term of supervised release otherwise
+40 required by law.
+41 (c) In ordering a sentence reduction, the court shall, unless counter-
+42 vailing considerations require, reduce the applicant's sentence so that
+43 the applicant will be eligible for immediate release from prison after
+44 the necessary calculations.
+45 (d) The court may not increase any applicant's sentence, and if the
+46 original judgment was the result of a plea agreement, resentencing
+47 pursuant to this section shall not constitute grounds for a prosecutor
+48 or the court to withdraw their agreement to the original plea agreement.
+49 4. (a) There shall be a rebuttable presumption that the applicant's
+50 sentence shall be reduced in the case of:
+51 (i) an applicant who is fifty-five years of age or older on the date
+52 on which the applicant files an application for a sentence reduction
+53 pursuant to subdivision one of this section; or
+54 (ii) an applicant who was twenty-five years old or younger on the date
+55 on which the applicant committed the offense or offenses for which the
+56 applicant is imprisoned.
+
+S. 158--A 4
+1 (b) The court, in determining whether to reduce a term of imprisonment
+2 pursuant to subdivision three of this section, shall consider the
+3 following factors:
+4 (i) the history and characteristics of the applicant at the time of
+5 the application for a reduction in sentence, including but not limited
+6 to:
+7 (1) any history of abuse, trauma, or involvement in the child welfare
+8 system;
+9 (2) the potential benefits to children and family members of reunifi-
+10 cation with the applicant;
+11 (3) rehabilitation demonstrated by the applicant;
+12 (4) the applicant's records while incarcerated; and
+13 (5) the applicant's efforts to participate in educational, therapeu-
+14 tic, and vocational opportunities while incarcerated to the extent such
+15 programs were available; provided however that the fact that the appli-
+16 cant may have been unable to participate in treatment or other program-
+17 ming while incarcerated despite such applicant's willingness to do so
+18 shall not be considered a negative factor in determining an application
+19 pursuant to this section;
+20 (ii) the circumstances of the offense, including the applicant's role
+21 in its commission, whether the applicant was under the influence of
+22 another, and whether there is any other factor that would tend to dimin-
+23 ish the applicant's culpability;
+24 (iii) any report from a physical, mental, or psychiatric examination
+25 of the applicant conducted by a licensed healthcare professional;
+26 (iv) any statement offered in response to this application by any
+27 victim of an offense for which the applicant is imprisoned or by a fami-
+28 ly member of the victim if the victim is deceased;
+29 (v) any evidence concerning whether the applicant's sentence was
+30 enhanced because the applicant exercised their constitutional right to a
+31 trial, including but not limited to, evidence concerning the plea offers
+32 made prior to the trial;
+33 (vi) any presentation of argument and evidence by counsel for the
+34 applicant or by the applicant;
+35 (vii) any presentation of argument and evidence by the prosecutor; and
+36 (viii) the financial cost of continued incarceration to the state
+37 and/or localities.
+38 5. A written order determining an application for reduction of
+39 sentence shall issue forthwith and in no event later than thirty days
+40 after any hearing or after all submissions have been filed if no hearing
+41 is held. Such an order shall include detailed written findings of fact
+42 and the reasons for granting or denying the application.
+43 6. In calculating any new sentence to be served by the applicant, such
+44 applicant shall be credited for any jail time credited towards the
+45 subject convictions as well as any period of incarceration credited
+46 toward the sentence or sentences originally imposed.
+47 7. An appeal may be taken as of right in accordance with applicable
+48 provisions of this chapter:
+49 (a) from an order denying the application for a sentence reduction; or
+50 (b) from a new sentence imposed under this section and may be based on
+51 the grounds that:
+52 (i) the term of the new sentence is harsh or excessive; or
+53 (ii) the term of the new sentence is unauthorized as a matter of law.
+54 8. The applicant shall be permitted to file successive applications
+55 and such applications shall not be considered more than once every three
+56 years.
+
+S. 158--A 5
+1 9. (a) This section shall not be construed to abridge or modify any
+2 existing remedy an incarcerated individual may have under habeas corpus,
+3 statutory or judicial postconviction relief, or any other legal frame-
+4 work.
+5 (b) An application under this section shall not impact in any way or
+6 be impacted in any way by any pending habeas or other postconviction
+7 proceeding, nor shall the denial of an application under this section
+8 preclude such remedies from being granted.
+9 10. In three years, the comptroller shall conduct an analysis of
+10 savings found from decarceration and shall make recommendations to the
+11 legislature regarding diverting such savings to fund prison-based and
+12 community-based programs designed to counter recidivism through educa-
+13 tion, therapeutic intervention, maintenance of familial and social
+14 networks, restorative justice practices for survivors of crimes, and
+15 successful post-custodial re-entry to society.
+16 11. (a) The clerk of the court upon determination of an application
+17 filed pursuant to this section shall report the following information to
+18 the office of court administration:
+19 (i) the name, department identification number, and race of each
+20 incarcerated individual who has been denied or granted resentencing;
+21 (ii) how many years of imprisonment each incarcerated individual
+22 served at the time of the application;
+23 (iii) any new sentence if applicable;
+24 (iv) the county and the name of the judge deciding the application;
+25 (v) whether the prosecutor consented, opposed or took no position on
+26 the application; and
+27 (vi) if any prior applications had been submitted and the date such
+28 applications were decided.
+29 (b) The office of court administration shall provide an annual collec-
+30 tive report containing the information received from the clerks of the
+31 court pursuant to paragraph (a) of this subdivision to the governor and
+32 legislature.
+33 § 2. Any applicant who is immediately eligible to apply for a sentence
+34 reduction pursuant to section 440.45 of the criminal procedure law shall
+35 be provided the notice required pursuant to paragraph (d) of subdivision
+36 1 of such section within sixty days of the effective date of this act.
+37 § 3. This act shall take effect immediately and shall apply to
+38 offenses committed prior to, on or after the effective date of this act.

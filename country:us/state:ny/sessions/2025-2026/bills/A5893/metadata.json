@@ -303,6 +303,18 @@
       "_processing": {
         "log_file_created": "2026-12-10T03:59:14Z"
       }
+    },
+    {
+      "description": "SIGNED CHAP.429",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -412,7 +424,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T03:59:14Z",
+    "logs_latest_update": "2026-12-16T01:57:40Z",
     "text_extraction_latest_update": "2026-12-12T23:56:02.733868Z",
     "text_extraction_from_logs_update": "2026-12-10T03:59:14Z"
   }

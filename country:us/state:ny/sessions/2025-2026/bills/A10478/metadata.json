@@ -211,6 +211,28 @@
       "_processing": {
         "log_file_created": "2026-12-10T03:59:14Z"
       }
+    },
+    {
+      "description": "SIGNED CHAP.453",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:31Z"
+      }
+    },
+    {
+      "description": "APPROVAL MEMO.20",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:57:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -276,7 +298,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T03:59:14Z",
+    "logs_latest_update": "2026-12-16T01:57:31Z",
     "text_extraction_latest_update": "2026-12-12T22:19:46.430146Z",
     "text_extraction_from_logs_update": "2026-12-10T03:59:14Z"
   }

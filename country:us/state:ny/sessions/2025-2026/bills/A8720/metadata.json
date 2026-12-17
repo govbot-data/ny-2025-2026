@@ -275,6 +275,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Anil Beephan Jr.\"}",
       "organization_id": null
+    },
+    {
+      "name": "MaryJane Shimsky",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"MaryJane Shimsky\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

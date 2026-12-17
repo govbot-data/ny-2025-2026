@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S3885",
-  "title": "Prohibits segregated confinement of children in a detention facility",
+  "title": "Prohibits restriction, isolation holding or confinement of children in a detention facility",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Prohibits segregated confinement of children in a detention facility; defines segregated confinement."
+      "abstract": "Prohibits restriction, isolation holding or confinement of children in a detention facility; provides that any such restriction, isolation holding or confinement of such children shall only be used when the child constitutes an imminent, serious and evident risk of physical injury to themself or others and shall only be used for a limited period of time."
     }
   ],
   "other_titles": [],
@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:52Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO CHILDREN AND FAMILIES",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:22:36Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 3885A",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:22:36Z"
+      }
     }
   ],
   "sponsorships": [
@@ -72,11 +97,6 @@
       "identifier": "A 7414",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 7414",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -89,6 +109,17 @@
         },
         {
           "url": "http://legislation.nysenate.gov/pdf/bills/2025/S3885",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S3885A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S3885A",
           "media_type": "application/pdf"
         }
       ],
@@ -113,6 +144,30 @@
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/FCT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "EXC \u00a7 510",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/EXC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "EXC \u00a7 504-A",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/EXC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "SOS \u00a7 404",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/SOS/"
     }
   ],
   "sources": [
@@ -137,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:52Z",
+    "logs_latest_update": "2026-12-17T12:22:36Z",
     "text_extraction_latest_update": "2026-12-12T22:22:27.064114Z",
     "text_extraction_from_logs_update": "2026-07-21T18:58:52Z"
   }

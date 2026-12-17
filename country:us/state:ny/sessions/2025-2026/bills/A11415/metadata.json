@@ -49,18 +49,7 @@
       "organization_id": "~{\"name\": \"Rules Committee\"}"
     }
   ],
-  "related_bills": [
-    {
-      "identifier": "S 10303",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 10303",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    }
-  ],
+  "related_bills": [],
   "versions": [
     {
       "note": "A11415",

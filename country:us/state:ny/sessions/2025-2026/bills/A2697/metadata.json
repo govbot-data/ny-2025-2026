@@ -278,6 +278,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Andrea Bailey\"}",
       "organization_id": null
+    },
+    {
+      "name": "Michael J. Fitzpatrick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael J. Fitzpatrick\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

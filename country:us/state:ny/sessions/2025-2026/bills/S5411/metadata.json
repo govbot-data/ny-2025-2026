@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Andrew J. Lanza\"}",
       "organization_id": null
+    },
+    {
+      "name": "Mark Walczyk",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Walczyk\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Imposes certain sentences of imprisonment for offenses committed while using public transportation; creates the offense of reckless endangerment on public transportation as a class A-I felony."
+      "abstract": "Enacts \"Jacky's law\" to impose certain sentences of imprisonment for offenses committed while using public transportation; creates the offense of reckless endangerment on public transportation as a class A-I felony."
     }
   ],
   "other_titles": [],
@@ -36,6 +36,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:46Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO CODES",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:22:47Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9938A",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:22:47Z"
       }
     }
   ],
@@ -142,11 +167,6 @@
       "identifier": "A 11222",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 11222",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -164,10 +184,45 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S9938A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S9938A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "PEN \u00a7 120.80",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PEN \u00a7 70.16",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PEN \u00a7 125.27",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/"
+    },
     {
       "publication": "New York Laws",
       "citation": "PEN \u00a7 120.80",
@@ -215,7 +270,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:46Z",
+    "logs_latest_update": "2026-12-17T12:22:47Z",
     "text_extraction_latest_update": "2026-12-12T23:13:46.504880Z",
     "text_extraction_from_logs_update": "2026-07-21T18:58:46Z"
   }

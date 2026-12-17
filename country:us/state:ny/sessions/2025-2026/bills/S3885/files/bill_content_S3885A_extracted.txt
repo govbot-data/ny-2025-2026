@@ -1,0 +1,259 @@
+Title: 
+Official Title: 
+Source: versions - S3885A
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+3885--A
+2025-2026 Regular Sessions
+IN SENATE
+January 30, 2025
+___________
+Introduced by Sen. SALAZAR -- read twice and ordered printed, and when
+printed to be committed to the Committee on Children and Families --
+recommitted to the Committee on Children and Families in accordance
+with Senate Rule 6, sec. 8 -- committee discharged, bill amended,
+ordered reprinted as amended and recommitted to said committee
+AN ACT to amend the executive law and the social services law, in
+relation to prohibiting segregated confinement of children in a
+detention facility
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. This act shall be known and may be cited as the "no kids in
+2 solitary act".
+3 § 2. Subdivision 5 of section 504-a of the executive law, as added by
+4 chapter 478 of the laws of 1978, is amended to read as follows:
+5 5. A juvenile delinquent residing in a facility operated pursuant to
+6 this title may be maintained in group confinement if [he] such juvenile
+7 delinquent constitutes a serious and evident [danger] risk of physical
+8 injury to [himself] themself or other persons, if such confinement is
+9 clearly necessary to prevent escape, if the child demonstrates by [his]
+10 their behavior that [he is] they are in need of special care and atten-
+11 tion in a living unit separate from [his] their normal surroundings, or
+12 if such confinement is necessary for purposes of the child's own
+13 protection. Section five hundred ten of this title shall apply to chil-
+14 dren in group confinement. The division shall promulgate regulations
+15 providing for a procedure governing transfers to group confinement and
+16 periodic review of such confinement.
+17 § 3. The executive law is amended by adding a new section 510 to read
+18 as follows:
+19 § 510. Isolation of children. 1. Except as provided in subdivision two
+20 of this section, all forms of segregated, isolated or solitary confine-
+21 ment of children are prohibited.
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD07969-06-6
+
+S. 3885--A 2
+1 2. In all secure detention facilities certified by the office, includ-
+2 ing specialized secure detention facilities jointly certified in consul-
+3 tation with the state commission of correction, in all secure and limit-
+4 ed secure facilities where children who are placed with or committed to
+5 the custody of the office are held, and in all limited secure facilities
+6 operated pursuant to a juvenile justice services close to home initi-
+7 ative approved and overseen by the office pursuant to section four
+8 hundred four of the social services law, any form of restriction,
+9 isolation, holding or confinement of a child to any room or space,
+10 including the child's own room, when the door is closed or the child is
+11 authoritatively told not to leave the room or space regardless of wheth-
+12 er the door to the room or space is locked, shall be used only in cases
+13 where a child constitutes an imminent, serious and evident risk of phys-
+14 ical injury to themself or others.
+15 (a) Such restriction, isolation or confinement shall not be used as a
+16 form of punishment or discipline, coercion, retaliation, or humiliation,
+17 in lieu of adequate staffing, for the convenience of staff, or as a
+18 consequence for property damage.
+19 (b) Such restriction, isolation or confinement shall not be utilized
+20 unless every attempt has been made to anticipate and de-escalate behav-
+21 ior using less intrusive techniques and such attempts have been
+22 exhausted and found to be ineffective.
+23 (c) Such restriction, isolation or confinement shall not be used for
+24 children who are on special supervision status for suicide, have signif-
+25 icant intellectual or developmental disabilities, have a seizure disor-
+26 der, or whose individualized plan prohibits the use of such restriction.
+27 (d) Such restriction, isolation or confinement shall be authorized
+28 only by the facility director or the acting director. Authorization
+29 shall be obtained prior to actual placement of a child in confinement.
+30 The facility director or the acting director shall memorialize the deci-
+31 sion in writing within one hour, including the specific circumstances
+32 rising to the level of imminent, serious and evident risk of physical
+33 injury to themselves or others, as well as all other information
+34 required in paragraph (l) of this subdivision.
+35 (e) Such restriction, isolation or confinement may only be used for
+36 the least amount of time necessary. The child shall be immediately
+37 released back into general population when the child has sufficiently
+38 calmed and in no circumstances later than two hours after being placed
+39 in any such restriction. Any staff member may determine that a child has
+40 sufficiently calmed to be released from such restriction.
+41 (f) As soon as practicable after the commencement of such restriction,
+42 each isolated child shall be seen by medical or clinical staff to deter-
+43 mine whether the child has any known injury or medical condition requir-
+44 ing removal from such restriction.
+45 (g) Clinical staff, including licensed psychiatrists, psychologists,
+46 or social workers who regularly work with youth, shall visit the child
+47 during the period of such restriction, isolation or confinement for the
+48 purpose of assisting the child to calm. If a clinician determines that a
+49 child is sufficiently calm, the child shall be released from such
+50 restriction. A visit shall mean actual entry into the room of confine-
+51 ment with the child or removal of the child from the room of confinement
+52 for the purpose of discussion. Visual checks or discussion through the
+53 door or window of the confinement room shall not constitute a visit for
+54 the purposes of this section. Any visit shall be included in the total
+55 time in confinement for the purposes of reporting and calculating the
+56 maximum period of confinement.
+
+S. 3885--A 3
+1 (h) Children shall be afforded phone calls or electronic communication
+2 with a parent or other supportive person on their approved call list
+3 within the first thirty minutes of such restriction.
+4 (i) At least one staff person shall be positioned in a manner that
+5 enables such staff person to hear the child in any such restriction
+6 should the child request assistance. Staff shall visually observe the
+7 child at least every fifteen minutes and shall vary the check-in times
+8 so that they are not predictable to the child.
+9 (j)(i) Under no circumstances shall a child be subjected to any such
+10 restriction, isolation or confinement for a total of more than two hours
+11 in a twenty-four hour period.
+12 (ii) Any child who is returned to any such restriction, isolation or
+13 confinement within two hours of their release shall be considered to
+14 have been in continuous restriction, isolation or confinement for
+15 purposes of reporting and calculating the maximum period of confinement.
+16 (iii) Return to restriction, isolation or confinement after a lapse of
+17 twenty-four hours from the time of release shall be considered as
+18 commencing a new period of such confinement.
+19 (iv) Manipulation of consecutive periods of restriction, isolation or
+20 confinement to evade reporting and approval requirements, or to evade
+21 the spirit of this section, is prohibited.
+22 (v) Any time a child is subjected to any such restriction, isolation
+23 or confinement more than one time within a seven-day period, such
+24 child's multidisciplinary support team shall immediately be notified and
+25 shall promptly provide notice to the ombudsperson, the child's parent or
+26 other supportive adult identified by the child, and the child's attorney
+27 of a meeting that shall be held within twenty-four hours of the second
+28 period of such restriction. The multidisciplinary support team meeting
+29 shall include the child and the ombudsperson, and shall permit the
+30 child's parent or supportive adult and the child's attorney to partic-
+31 ipate in the meeting in person, by phone or by videoconference at their
+32 request. The meeting participants shall review the child's individual
+33 intervention plan and develop additional or alternative interventions to
+34 support the child and de-escalate behaviors without the further use of
+35 restriction. The multidisciplinary support team, including the child and
+36 the ombudsperson, shall periodically meet, re-evaluate, and adjust the
+37 individual intervention plan over the two-week period following such
+38 restriction. The multidisciplinary support team shall continue to meet
+39 thereafter if the team determines the need for continued meetings or if
+40 the child is again placed in any such restriction. The child's parent or
+41 supportive adult and the child's attorney shall be notified of and
+42 permitted to participate, in person or by phone or videoconference, in
+43 all such meetings.
+44 (k) Places of restriction, isolation or confinement within the facili-
+45 ty shall be designated by the facility director and approved by the
+46 deputy commissioner of the division of juvenile justice and opportu-
+47 nities for youth or their designee. The place of restriction, isolation
+48 or confinement shall be designed and operated utilizing best practices
+49 to create a trauma-informed, calming, supportive, therapeutic environ-
+50 ment with appropriate calming visual, auditory, and tactile stimuli. The
+51 place of restriction, isolation or confinement shall be lighted, heated
+52 and ventilated the same as other comparable living areas in the facili-
+53 ty. The place of restriction, isolation or confinement shall be
+54 furnished with the items necessary for the health and comfort of the
+55 occupant, including, but not limited to, a bed, chair, desk or chest,
+56 mattress, pillow, sheet, blanket and personal items. If the possession
+
+S. 3885--A 4
+1 of any of these items, except for bed and bedding, would be detrimental
+2 to the safety of the occupant or others, they may be removed during such
+3 period upon authorization by the director or the acting director. Chil-
+4 dren in such place of restriction, isolation or confinement shall have
+5 access to bathroom and toilet facilities and shall receive meals and
+6 fluids on the same schedule as they otherwise would if not in such place
+7 of restriction, isolation or confinement.
+8 (l) Facilities shall report each instance of restriction, isolation or
+9 confinement. Written reports shall be submitted by the facility director
+10 to the deputy commissioner of the division of juvenile justice and
+11 opportunities for youth and the ombudsperson assigned to the facility on
+12 a daily basis and forwarded to the parent or guardian and the attorney
+13 for the child within forty-eight hours of the incident. Reports shall
+14 include:
+15 (i) the name and age of each child;
+16 (ii) the duration of each period of restriction, isolation or confine-
+17 ment;
+18 (iii) the specific circumstance rising to the level of imminent, seri-
+19 ous and evident risk of physical injury to themselves or others;
+20 (iv) the individual who approved restriction, isolation or confine-
+21 ment;
+22 (v) all measures employed to anticipate and de-escalate behavior using
+23 less intrusive techniques prior to restriction, isolation or confine-
+24 ment;
+25 (vi) whether a physical, mechanical or medical restraint was used;
+26 (vii) the steps that were taken to reduce the amount of time the child
+27 was in restriction, isolation or confinement;
+28 (viii) whether any items were removed from the place of such
+29 restriction, isolation or confinement, along with specific, detailed
+30 reasons for removal of each item;
+31 (ix) the start and end times of clinician visits, including the
+32 clinician's name and credentials; and
+33 (x) attempts to contact the parent or guardian of each child in
+34 restriction, isolation or confinement.
+35 3. The office of children and family services shall publish monthly
+36 reports on its website, with semi-annual and annual cumulative reports,
+37 of the total number of children who were subjected to such restriction,
+38 isolation or confinement in all secure detention facilities certified by
+39 the office, including specialized secure detention facilities jointly
+40 certified in consultation with the state commission of correction, in
+41 all secure and limited secure facilities where children who are placed
+42 with or committed to the custody of the office are held, and in all
+43 limited secure facilities operated pursuant to a juvenile justice
+44 services close to home initiative approved and overseen by the office
+45 pursuant to section four hundred four of the social services law. Such
+46 reports shall be published within thirty days after the end of each
+47 reporting period. The reports shall provide the number of children
+48 subjected to restriction, isolation or confinement, disaggregated by
+49 type of facility and further disaggregated by facility. The reports
+50 shall further provide a breakdown of the number of children subjected to
+51 restriction, isolation or confinement, disaggregated by type of facility
+52 and further disaggregated by facility, by:
+53 (a) age;
+54 (b) race;
+55 (c) gender;
+56 (d) the length of time of such restriction;
+
+S. 3885--A 5
+1 (e) the number of children subject to such restriction;
+2 (f) the number of children subject to such restriction, isolation or
+3 confinement who have been diagnosed with a mental illness;
+4 (g) the number of children subject to such restriction, isolation or
+5 confinement more than once in the reporting period; and
+6 (h) the number of children subject to such restriction, isolation or
+7 confinement who were transferred to an acute care psychiatric hospital
+8 or other inpatient psychiatric facility following such restriction.
+9 § 4. Paragraph (a) of subdivision 10 of section 404 of the social
+10 services law, as added by section 1 of subpart A of part G of chapter 57
+11 of the laws of 2012, is amended and a new subdivision 10-a is added to
+12 read as follows:
+13 (a) The initiative shall be subject to the office of children and
+14 family services' ongoing oversight and monitoring including, but not
+15 limited to: case record reviews; staff, family, and client interviews;
+16 on-site inspections; review of data regarding provider performance,
+17 youth and staff safety, and quality of care, which must be provided to
+18 the office in order to carry out its responsibilities, in the form and
+19 manner and at such times as required by the office; review of reports
+20 regarding the use of restriction, isolation or confinement provided to
+21 the office pursuant to paragraph (l) of subdivision two of section five
+22 hundred ten of the executive law; and continued licensing and monitoring
+23 of the authorized agencies providing services under the plan pursuant to
+24 this chapter.
+25 10-a. If the social services district receives the necessary approval
+26 of a plan for juvenile delinquents placed in limited secure settings,
+27 the district shall operate the plan in accordance with section five
+28 hundred ten of the executive law.
+29 § 5. This act shall take effect immediately; provided, however that
+30 the amendments to section 404 of the social services law made by section
+31 four of this act shall not affect the repeal of such section and shall
+32 be deemed repealed therewith.

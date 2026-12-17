@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - S9938A
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+9938--A
+IN SENATE
+April 16, 2026
+___________
+Introduced by Sens. CHAN, BORRELLO, CANZONERI-FITZPATRICK, GALLIVAN,
+LANZA, MATTERA, MURRAY, ORTT, PALUMBO, RHOADS, WEBER, WEIK -- read
+twice and ordered printed, and when printed to be committed to the
+Committee on Codes -- committee discharged, bill amended, ordered
+reprinted as amended and recommitted to said committee
+AN ACT to amend the penal law, in relation to enacting "Jacky's Law" in
+relation to establishing the sentence of imprisonment for offenses
+committed while using public transportation
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. This act shall be known and may be cited as "Jacky's law".
+2 § 2. The penal law is amended by adding a new section 70.16 to read as
+3 follows:
+4 § 70.16 Sentence of imprisonment for offenses committed while using
+5 public transportation.
+6 1. Sentencing. (a) Where a person is convicted of a specified offense
+7 while in or upon property owned, leased or used by a public transporta-
+8 tion system, including but not limited to train stations, bus stations,
+9 and vehicles, the crime shall be deemed to be one degree higher than the
+10 specified offense the defendant committed, or one category higher than
+11 the offense level applicable to the defendant's conviction for an
+12 attempt or conspiracy to commit a specified offense, whichever is appli-
+13 cable.
+14 (b) Notwithstanding any other provision of law, where the defendant is
+15 convicted of a specified offense while in or upon property owned,
+16 leased, or used by a public transportation system, including but not
+17 limited to train stations, bus stations, and vehicles, and the specified
+18 offense is a class B felony, such offense shall be deemed a class A-I
+19 felony, punishable by an indeterminate sentence with a maximum period of
+20 life imprisonment and a minimum period as set forth in subparagraph (i)
+21 of paragraph (a) of subdivision three of section 70.00 of this article.
+22 (c) Notwithstanding any other provision of law, where the defendant is
+23 convicted of a specified offense while in or upon property owned,
+24 leased, or used by a public transportation system, including but not
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD15530-06-6
+
+S. 9938--A 2
+1 limited to train stations, bus stations, and vehicles, and the specified
+2 offense is a class A-I felony, the minimum period of the indeterminate
+3 sentence shall be not less than twenty years.
+4 (d) When a person is convicted of a specified offense while in or upon
+5 property owned, leased, or used by a public transportation system,
+6 including but not limited to train stations, bus stations, and vehicles,
+7 and the specified offense is a violent felony offense, as defined in
+8 section 70.02 of this article, the offense pursuant to this section
+9 shall be deemed a violent felony offense.
+10 (e) If the crime committed in the public transportation system is a
+11 class B felony or higher charge, no one will qualify for youth offender
+12 status.
+13 2. Specified offenses. For the purpose of this section, a specified
+14 offense shall mean (a) any offenses in articles one hundred twenty, one
+15 hundred twenty-one, one hundred thirty, one hundred fifty, one hundred
+16 sixty and two hundred sixty-five of this chapter; and
+17 (b) criminal sale of a controlled substance in the fifth degree as
+18 defined in section 220.31; criminal sale of a controlled substance in
+19 the fourth degree as defined in section 220.34; criminal sale of a
+20 controlled substance in the third degree as defined in section 220.39;
+21 criminal sale of a controlled substance in the second degree as defined
+22 in section 220.41; criminal sale of a controlled substance in the first
+23 degree as defined in section 220.43; operating as a major trafficker as
+24 defined in section 220.77; aggravated patronizing a minor for prostitu-
+25 tion in the third degree, as defined in section 230.11; aggravated
+26 patronizing a minor for prostitution in the second degree, as defined in
+27 section 230.12, aggravated patronizing a minor for prostitution in the
+28 first degree, as defined in section 230.13; promoting prostitution in
+29 the fourth degree as defined in section 230.20; promoting prostitution
+30 in the third degree as defined in section 230.25; promoting prostitution
+31 in the second degree as defined in section 230.30; promoting prostitu-
+32 tion in the first degree as defined in section 230.32; compelling pros-
+33 titution as defined in section 230.33; sex trafficking as defined in
+34 section 230.34; and sex trafficking of a child as defined in section
+35 230.34-a, of this chapter.
+36 § 3. The penal law is amended by adding a new section 120.80 to read
+37 as follows:
+38 § 120.80. Reckless endangerment on public transportation.
+39 A person is guilty of reckless endangerment on public transportation
+40 when such person intentionally shoves, strikes, kicks, or otherwise
+41 subjects another person to physical contact which causes such other
+42 person to fall on train or subway tracks or creates a substantial risk
+43 of subjecting such person to a collision with a motor vehicle.
+44 Reckless endangerment on public transportation is a class A-I felony.
+45 § 4. Subparagraph (xiii) of paragraph (a) of subdivision 1 of section
+46 125.27 of the penal law, as added by chapter 300 of the laws of 2001, is
+47 amended and a new subparagraph (xiv) is added to read as follows:
+48 (xiii) the victim was killed in furtherance of an act of terrorism, as
+49 defined in paragraph (b) of subdivision one of section 490.05 of this
+50 chapter; [and] or
+51 (xiv) the killing occurred in or upon property owned, leased, or used
+52 by a public transportation system, including but not limited to train
+53 stations, bus stations, and vehicles; and
+54 § 5. This act shall take effect immediately.

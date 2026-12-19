@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - S10722A
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+10722--A
+IN SENATE
+October 16, 2026
+___________
+Introduced by Sens. HINCHEY, FAHY -- read twice and ordered printed, and
+when printed to be committed to the Committee on Rules -- committee
+discharged, bill amended, ordered reprinted as amended and recommitted
+to said committee
+AN ACT to amend the labor law, in relation to prohibiting healthcare
+non-compete agreements and certain restrictive covenants
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. The labor law is amended by adding a new section 191-d to
+2 read as follows:
+3 § 191-d. Healthcare non-compete agreements. 1. For purposes of this
+4 section, the term:
+5 (a) "healthcare non-compete agreement" means any agreement, or clause
+6 contained in any agreement, between an employer and a covered healthcare
+7 worker that prohibits or restricts such covered healthcare worker from
+8 obtaining employment after the conclusion of employment with the employ-
+9 er included as a party to the agreement;
+10 (b) "covered healthcare worker" means any person holding any of the
+11 licenses specified in this paragraph who, whether or not employed under
+12 a contract of employment, works in a healthcare facility under the
+13 supervision of a person or entity who manages such facility. The
+14 provisions of this paragraph shall apply to persons holding the follow-
+15 ing licenses: a physician licensed pursuant to article one hundred
+16 thirty-one of the education law, a physician assistant licensed pursuant
+17 to article one hundred thirty-one-B of the education law, a chiropractor
+18 licensed pursuant to article one hundred thirty-two of the education
+19 law, a dentist licensed pursuant to article one hundred thirty-three of
+20 the education law, a perfusionist licensed pursuant to article one
+21 hundred thirty-four of the education law, a veterinarian licensed pursu-
+22 ant to article one hundred thirty-five of the education law, a physical
+23 therapist licensed pursuant to article one hundred thirty-six of the
+24 education law, a pharmacist licensed pursuant to article one hundred
+25 thirty-seven of the education law, a nurse licensed pursuant to article
+26 one hundred thirty-nine of the education law, a podiatrist licensed
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD16456-03-6
+
+S. 10722--A 2
+1 pursuant to article one hundred forty-one of the education law, an opto-
+2 metrist licensed pursuant to article one hundred forty-three of the
+3 education law, a psychologist licensed pursuant to article one hundred
+4 fifty-three of the education law, an occupational therapist licensed
+5 pursuant to article one hundred fifty-six of the education law, a speech
+6 pathologist or audiologist licensed pursuant to article one hundred
+7 fifty-nine of the education law, or a mental health practitioner
+8 licensed pursuant to article one hundred sixty-three of the education
+9 law.
+10 2. No employer or its agent, or the officer or agent of any corpo-
+11 ration, partnership, limited liability company, not-for-profit corpo-
+12 ration or association or other entity, shall seek, require, demand or
+13 accept a healthcare non-compete agreement from any covered healthcare
+14 worker. Any healthcare non-compete agreement sought, required, demanded
+15 or accepted after the effective date of this section shall be null,
+16 void, and unenforceable.
+17 3. (a) A covered healthcare worker may bring a civil action in a court
+18 of competent jurisdiction against any employer or persons alleged to
+19 have violated this section. A covered healthcare worker shall bring such
+20 action within two years of the later of:
+21 (i) when the prohibited healthcare non-compete agreement was signed;
+22 (ii) when the covered healthcare worker learns of the prohibited
+23 healthcare non-compete agreement;
+24 (iii) when the employment or contractual relationship is terminated;
+25 or
+26 (iv) when the employer takes any step to enforce the healthcare non-
+27 compete agreement.
+28 The court shall void any such healthcare non-compete agreement and to
+29 order all appropriate relief, including enjoining the conduct of any
+30 person or employer; ordering payment of liquidated damages; and awarding
+31 lost compensation, compensatory damages, reasonable attorneys' fees and
+32 costs to the covered healthcare worker.
+33 (b) For the purposes of this subdivision, liquidated damages shall be
+34 calculated as an amount not more than ten thousand dollars per covered
+35 healthcare worker. The court shall award liquidated damages to every
+36 covered healthcare worker affected under this section, in addition to
+37 any other remedies permitted by this section.
+38 4. Nothing in this section shall be construed or interpreted as limit-
+39 ing the protections of healthcare workers under any other provision of
+40 federal, state, or local law, rule, or regulation relating to the abili-
+41 ty of an employer to enter into an agreement with a prospective or
+42 current covered healthcare worker that: (a) establishes a fixed term of
+43 service and/or exclusivity during employment; (b) prohibits disclosure
+44 of trade secrets; (c) prohibits disclosure of confidential and proprie-
+45 tary client information; or (d) prohibits solicitation of clients of the
+46 employer; provided that such agreements do not otherwise restrict compe-
+47 tition in violation of this section.
+48 5. Nothing in this section shall be construed to amend, modify,
+49 impair, or otherwise affect the application of enforcement of section
+50 two hundred two-k of this chapter, nor shall it be interpreted to create
+51 any conflict or inconsistency with such provision.
+52 6. No choice of law provision or choice of venue provision that would
+53 have the effect of avoiding or limiting the requirements of this section
+54 shall be enforceable if the covered healthcare worker is and has been,
+55 for at least thirty days immediately preceding such covered healthcare
+56 worker's cessation of employment, a resident of New York or employed in
+
+S. 10722--A 3
+1 New York, including individuals who work remotely in another state but
+2 who report to a New York worksite or office or who report to a New York-
+3 based supervisor.
+4 7. Every employer shall inform their employees of their protections
+5 and rights under this section by posting a notice thereof pursuant to
+6 section forty-five of this chapter. Such notice shall be posted conspic-
+7 uously in easily accessible and well-lighted places customarily
+8 frequented by employees and applicants for employment.
+9 § 2. The labor law is amended by adding a new section 45 to read as
+10 follows:
+11 § 45. Notice to employees related to healthcare non-compete agree-
+12 ments. The department shall be tasked with developing a notice to
+13 inform employees of their protections and rights pursuant to section one
+14 hundred ninety-one-d of this chapter. Such notice shall be provided to
+15 employers for distribution to employees and posted on the department's
+16 website.
+17 § 3. Severability clause. If any clause, sentence, paragraph, subdivi-
+18 sion, section or part of this act shall be adjudged by any court of
+19 competent jurisdiction to be invalid, such judgment shall not affect,
+20 impair, or invalidate the remainder thereof, but shall be confined in
+21 its operation to the clause, sentence, paragraph, subdivision, section
+22 or part thereof directly involved in the controversy in which such judg-
+23 ment shall have been rendered. It is hereby declared to be the intent of
+24 the legislature that this act would have been enacted even if such
+25 invalid provisions had not been included herein.
+26 § 4. This act shall take effect on the thirtieth day after it shall
+27 have become a law and shall be applicable to contracts entered into or
+28 modified on or after such effective date and shall have no retroactive
+29 effect; provided, however, that section two of this act shall take
+30 effect on the one hundred eightieth day after it shall have become a
+31 law. Effective immediately, the addition, amendment, and/or repeal of
+32 any rule or regulation necessary for the implementation of this act on
+33 its effective date are authorized to be made and completed on or before
+34 such effective date.

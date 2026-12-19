@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-12-10T03:59:08Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO RULES",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:32:00Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 10722A",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:32:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -73,10 +98,37 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S10722A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S10722A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "LAB \u00a7 191-D",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/LAB/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "LAB \u00a7 45",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/LAB/"
+    },
     {
       "publication": "New York Laws",
       "citation": "LAB \u00a7 191-D",
@@ -116,7 +168,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T03:59:08Z",
+    "logs_latest_update": "2026-12-19T11:32:00Z",
     "text_extraction_latest_update": "2026-12-13T00:37:53.156391Z",
     "text_extraction_from_logs_update": "2026-12-10T03:59:08Z"
   }

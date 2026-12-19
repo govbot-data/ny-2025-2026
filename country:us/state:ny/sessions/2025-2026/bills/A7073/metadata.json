@@ -59,11 +59,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Jerett Gandolfo",
+      "name": "Jarrett Gandolfo",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jerett Gandolfo\"}",
+      "person_id": "~{\"name\": \"Jarrett Gandolfo\"}",
       "organization_id": null
     }
   ],

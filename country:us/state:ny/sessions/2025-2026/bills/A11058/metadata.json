@@ -111,11 +111,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Paula Bologna",
+      "name": "Paul A. Bologna",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Paula Bologna\"}",
+      "person_id": "~{\"name\": \"Paul A. Bologna\"}",
       "organization_id": null
     }
   ],

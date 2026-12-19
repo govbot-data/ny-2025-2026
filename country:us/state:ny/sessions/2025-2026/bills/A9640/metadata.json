@@ -129,6 +129,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Michael Cashman\"}",
       "organization_id": null
+    },
+    {
+      "name": "Sarahana Shrestha",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarahana Shrestha\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

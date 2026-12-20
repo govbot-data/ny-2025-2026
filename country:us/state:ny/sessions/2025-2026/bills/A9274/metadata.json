@@ -269,6 +269,18 @@
       "_processing": {
         "log_file_created": "2026-12-10T03:59:12Z"
       }
+    },
+    {
+      "description": "VETOED MEMO.106",
+      "date": "2026-12-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-20T11:37:12Z"
+      }
     }
   ],
   "sponsorships": [
@@ -378,7 +390,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T03:59:12Z",
+    "logs_latest_update": "2026-12-20T11:37:12Z",
     "text_extraction_latest_update": "2026-12-13T00:29:29.281953Z",
     "text_extraction_from_logs_update": "2026-12-10T03:59:12Z"
   }

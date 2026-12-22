@@ -252,6 +252,18 @@
       "_processing": {
         "log_file_created": "2026-12-20T11:36:56Z"
       }
+    },
+    {
+      "description": "TABLED",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:00:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -473,7 +485,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-20T11:36:56Z",
+    "logs_latest_update": "2026-12-22T13:00:26Z",
     "text_extraction_latest_update": "2026-12-20T11:39:00.901547Z",
     "text_extraction_from_logs_update": "2026-12-20T11:36:56Z"
   }

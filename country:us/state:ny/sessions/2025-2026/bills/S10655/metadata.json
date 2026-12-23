@@ -39,6 +39,18 @@
       }
     },
     {
+      "description": "COMMITTEE DISCHARGED AND COMMITTED TO RULES",
+      "date": "2026-06-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:02:21Z"
+      }
+    },
+    {
       "description": "ORDERED TO THIRD READING CAL.1821",
       "date": "2026-06-04",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -275,7 +287,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:44Z",
+    "logs_latest_update": "2026-12-23T13:02:21Z",
     "text_extraction_latest_update": "2026-12-13T01:20:42.475470Z",
     "text_extraction_from_logs_update": "2026-07-21T18:58:44Z"
   }
